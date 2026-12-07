@@ -11,6 +11,8 @@ Published site: https://cyberhirsch.github.io/3DDesignFoundations/
 - `shortcuts.html` — 77 Blender shortcuts and menu paths (basics, subdivision modeling, sculpting,
   UVs, Shader Editor), each with a screenshot of what it does on hover, and five modifiers:
   Solidify, Lattice, Screw, Curve Bevel and Mirror
+- `unreal.html` — Week 10 onwards: 69 Unreal Engine 5.8 level-editor shortcuts, read from the engine
+  source's default key chords. Hand-written, one file
 - `topology.html` — SubD topology cheat sheet: rules, support loops, levels, poles, n-gons, holes,
   caps, loop reductions and inside corners, each as a cage, its subdivided result and a reflection
   check (47 renders), a pattern library of 42 solved problems (24 checked diagrams, 18 tile renders)
