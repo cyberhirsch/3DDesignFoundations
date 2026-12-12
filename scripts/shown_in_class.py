@@ -45,6 +45,7 @@ def placeholder(w, h):
     if not CREDITS:
         lines = lines[:3] if narrow else lines[:1]
     fs = (min(w, h) / 675 * 26) if narrow else 26 * s
+    fs = min(fs, 0.85 * min(w, 1.2 * h) / (0.62 * max(len(l) for l in lines)))  # fits even when a gallery crops the sides
     title = (min(w, h) / 675 * 56) if narrow else 60 * s
     icon = (min(w, h) / 675) if narrow else s
     block = 150 * icon + title * 1.4 + fs * 1.6 * len(lines)
